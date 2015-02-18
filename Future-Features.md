@@ -13,4 +13,4 @@
 ## Gameplay
 * Setup/load scenarios/maps with a defined goal
 * Rewards (money) for eliminating enemies
-* Define the type of maps we want to be building. Fixed lanes? Mazing? Adding non-dmg "towers" to maze?
+* Define the type of maps we want to be building. Fixed lanes? Mazing? Adding non-dmg "towers" for mazing?
