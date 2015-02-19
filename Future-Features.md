@@ -2,7 +2,7 @@
 * [Splash damage on base tower projectile](/lusffs/ProjectZero/issues/5)
 * [Pierce-through projectiles for magic towers](/lusffs/ProjectZero/issues/6)
 * [Arched projectile path for non-magical projectiles](/lusffs/ProjectZero/issues/7)
-* Particle emitting magical projectiles((/lusffs/ProjectZero/issues/9)
+* Particle emitting magical projectiles(/lusffs/ProjectZero/issues/9)
 * Upgrade system (economy and stats system related)
 * Possibility to select projectile type (configuring different towers of same type to shoot different projectiles with different perks, e.g "slowing" or "high dmg")
 
